@@ -18,7 +18,7 @@ I'm a Computer Engineering student at **Çukurova University** (2022–2027) wit
 
 ## Projects
 
-### ⭐ [MasterFabric Expo](https://github.com/semasertt/masterfabric-expo) · Open source
+### MasterFabric Expo](https://github.com/semasertt/masterfabric-expo · Open source
 A cross-platform mobile app framework for iOS, Android and web. I contributed feature development, bug fixes, code reviews and improvements to architecture, state management, theming and i18n.
 <br>`React Native` `Expo` `TypeScript` `Zustand` `Supabase`
 
@@ -33,16 +33,6 @@ An AI-powered airline disruption management solution built with a team: passenge
 | [InfraFix](https://github.com/semasertt/Infrafix) | Location-based urban fault reporting web app with JWT authentication and role-based access | Next.js, React, Leaflet, Supabase |
 | [Local RAG Assistant](https://github.com/semasertt/local-rag-assistant) | Fully offline assistant that answers only from the documents you give it | Python, RAG, LLM, Foundry Local |
 
-## Experience
-
-| Role | Where | When |
-|---|---|---|
-| **Software Engineering Intern** | Microsoft · Remote | Aug – Sep 2026 |
-| **Software Engineering Intern** | Turkish Technology · Istanbul | Jul – Aug 2026 |
-| **Open Source Collaborator** | MasterFabric Expo | Sep 2025 – Jun 2026 |
-| **Software Intern** | MZN Technology Software Solutions · Nevşehir | Jun – Aug 2025 |
-| **Cyber Security Intern** | Ölçsan Teknoloji A.Ş. · Istanbul | Aug – Sep 2024 |
-
 ## Skills
 
 **Languages**<br>
@@ -55,15 +45,6 @@ An AI-powered airline disruption management solution built with a team: passenge
 ![Tools](https://skillicons.dev/icons?i=git,github,vscode,androidstudio,visualstudio,figma)
 
 Also: Expo, React Native, RAG, LLM, vector databases, REST APIs, OOP, modular architecture
-
-## Certifications
-
-- Google Play Store Listing · Google Play Academy
-- GitHub Codespaces for Students · LinkedIn
-- AI4ResilientYouth, participation · Australian Aid / Kodluyoruz
-- Dart Programming · BTK Akademi
-- Applied Figma · BTK Akademi
-- Yeni İşime Hazırlanıyorum · Kodluyoruz
 
 ## Contributions
 
