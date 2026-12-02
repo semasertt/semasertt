@@ -10,10 +10,11 @@
 
 ## About me
 
-Computer Engineering student at **Çukurova University**, building mobile and web apps.
-
-- 🏆 1st place, Turkish Technology Global Talent Bridge Hackathon
-- 🤝 Organizing tech events with **GDG Adana** and **IEEE**
+- 🎓 I'm a Computer Engineering student at **Çukurova University**
+- 📱 I build **mobile and web apps** with Flutter, React Native and React
+- 🤖 I'm interested in **AI** and **RAG**
+- 🤝 I love organizing tech events with **GDG Adana**
+- 💬 Ask me about **Flutter**, **React Native** and **Expo**
 
 <div align="center">
 
