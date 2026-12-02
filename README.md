@@ -10,11 +10,14 @@
 
 ## About me
 
-- 🎓 I'm a Computer Engineering student at **Çukurova University**
-- 📱 I build **mobile and web apps** with Flutter, React Native and React
-- 🤖 I'm interested in **AI** and **RAG**
-- 🤝 I love organizing tech events with **GDG Adana**
-- 💬 Ask me about **Flutter**, **React Native** and **Expo**
+```diff
+@@ 👩‍💻 Mobile & Web Developer @@
++ 🎓 Computer Engineering student at Çukurova University
+- 📱 Building mobile and web apps with Flutter, React Native and React
+! 🤖 Interested in AI and RAG
++ 🤝 Organizing tech events with GDG Adana
+# 💬 Ask me about Flutter, React Native and Expo
+```
 
 <div align="center">
 
