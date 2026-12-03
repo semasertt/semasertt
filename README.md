@@ -17,6 +17,30 @@
 # 💬 Ask me about Flutter, React Native and Expo
 ```
 
+<details open>
+<summary><b>🚀 Projects</b></summary>
+
+### ⭐ [MasterFabric Expo](https://github.com/semasertt/masterfabric-expo) · Open source
+A cross-platform mobile app framework for iOS, Android and web. I contributed feature development, bug fixes, code reviews and improvements to architecture, state management, theming and i18n.
+<br>`React Native` `Expo` `TypeScript` `Zustand` `Supabase`
+
+### 🏆 ReacTR · Hackathon 1st place
+An AI-powered airline disruption management solution built with a team: passenger rebooking, connection-risk analysis and operational decision support.
+<br>`Python` `CP-SAT` `AI/ML` `React` `Data visualization`
+
+| Project | What it does | Built with |
+|---|---|---|
+| [Cap-Hub](https://github.com/semasertt/Cap_Hub) | Smart cave storage and reservation platform for exporters and warehouse owners | Flutter, Riverpod, Supabase |
+| [Shevmai](https://github.com/semasertt/Shevmai) | Baby health tracking app with growth monitoring and daily records | React Native, Expo, Supabase |
+| [InfraFix](https://github.com/semasertt/Infrafix) | Location-based urban fault reporting web app | Next.js, React, Leaflet, Supabase |
+| [Local RAG Assistant](https://github.com/semasertt/local-rag-assistant) | Fully offline assistant that answers only from your own documents | Python, RAG, LLM |
+
+</details>
+
+<details open>
+<summary><b>🐍 Contributions</b></summary>
+<br>
+
 <div align="center">
 
 <picture>
@@ -25,3 +49,5 @@
 </picture>
 
 </div>
+
+</details>
